@@ -188,11 +188,6 @@ python -m src.main --file queries.txt
 - List all camera IDs using H.265 with frame rate at least 30 fps in the AFR theater.
 - Which decoders are likely to drop frames for 4K feeds at 60 fps. Show the camera IDs and explain.
 
-### Color Control
-
-- Color is enabled by default
-- Disable color by setting the environment variable `NO_COLOR=1`
-
 ### FAQ
 
 **Output IDs differ from examples**
